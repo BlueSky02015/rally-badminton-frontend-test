@@ -1,0 +1,22 @@
+.members-section { padding: var(--sp-7) 0 var(--sp-9); }
+.member-table-wrap {
+  overflow-x: auto;
+  border: 1.5px solid var(--line);
+  border-radius: var(--radius);
+  background: #fff;
+}
+.member-table { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 480px; }
+.member-table th, .member-table td {
+  text-align: left;
+  padding: var(--sp-3) var(--sp-4);
+  border-bottom: 1px solid var(--line);
+}
+.member-table th {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: .05em;
+  color: var(--ink-soft);
+  font-weight: 500;
+}
+.member-table tr:last-child td { border-bottom: none; }

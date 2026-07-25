@@ -1,0 +1,50 @@
+:root {
+  /* Color */
+  --bg: #F7F9F8;
+  --bg-alt: #EEF3F1;
+  --ink: #13262E;
+  --ink-soft: #4C6169;
+  --line: #D8E2DF;
+
+  --court: #1D5C6B;
+  --court-dark: #123F49;
+  --court-tint: #E4EEEC;
+
+  --smash: #FF5A3C;
+  --smash-dark: #E24422;
+  --smash-tint: #FFE9E3;
+
+  --cork: #F2B93E;
+  --cork-tint: #FDF1D8;
+
+  --leaf: #6FA98A;
+  --leaf-tint: #E5F1EA;
+
+  --success: #2F8F5B;
+  --error: #D6402E;
+
+  /* Type */
+  --font-display: 'Bebas Neue', sans-serif;
+  --font-body: 'Inter', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  /* Spacing */
+  --sp-1: 4px;
+  --sp-2: 8px;
+  --sp-3: 12px;
+  --sp-4: 16px;
+  --sp-5: 24px;
+  --sp-6: 32px;
+  --sp-7: 48px;
+  --sp-8: 64px;
+  --sp-9: 96px;
+
+  /* Shape */
+  --radius: 10px;
+  --radius-sm: 6px;
+  --radius-pill: 999px;
+
+  /* Motion */
+  --ease: cubic-bezier(.4, 0, .2, 1);
+  --dur-fast: 150ms;
+}

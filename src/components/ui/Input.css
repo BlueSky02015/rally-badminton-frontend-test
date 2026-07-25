@@ -1,0 +1,13 @@
+.input {
+  width: 100%;
+  padding: 11px 14px;
+  border: 1.5px solid var(--line);
+  border-radius: 8px;
+  font-family: var(--font-body);
+  font-size: 14px;
+  background: var(--bg);
+  color: var(--ink);
+  transition: border-color var(--dur-fast) var(--ease);
+}
+.input:focus { outline: none; border-color: var(--court); background: #fff; }
+.input[aria-invalid="true"] { border-color: var(--error); }

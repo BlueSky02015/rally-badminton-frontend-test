@@ -1,0 +1,15 @@
+.tag {
+  display: inline-flex;
+  align-items: center;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  background: var(--leaf-tint);
+  color: var(--success);
+}
+.tag-warn { background: var(--cork-tint); color: #8A6410; }
+.tag-success { background: var(--leaf-tint); color: var(--success); }
+.tag-default { background: var(--court-tint); color: var(--court-dark); }
